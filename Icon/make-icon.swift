@@ -139,6 +139,7 @@ try iconutil.run()
 iconutil.waitUntilExit()
 guard iconutil.terminationStatus == 0 else { fatalError("iconutil failed") }
 
-// A full-size preview, handy for checking the design.
+// A full-size preview, handy for checking the design, and a smaller copy for the README.
 try png(pixels: 1024).write(to: URL(fileURLWithPath: "Icon/preview.png"))
-print("Wrote Resources/AppIcon.icns and Icon/preview.png")
+try png(pixels: 512).write(to: URL(fileURLWithPath: "Icon/icon.png"))
+print("Wrote Resources/AppIcon.icns, Icon/preview.png and Icon/icon.png")

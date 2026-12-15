@@ -1,5 +1,7 @@
 # Resolutions
 
+<img src="Icon/icon.png" alt="Resolutions app icon: two retro pixel-art computers" width="256">
+
 A menu-bar app for switching display resolutions on Apple Silicon Macs (macOS 13 or later).
 
 - One section per display, named as macOS names it
