@@ -18,3 +18,7 @@ Uses only public CoreGraphics and AppKit APIs.
 
 The app is signed ad hoc, which is enough to run it on the Mac that built it.
 To give it to others, sign with a Developer ID (`SIGN_ID="Developer ID Application: …" ./build.sh`) and notarize it.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
